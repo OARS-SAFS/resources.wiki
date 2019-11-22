@@ -3,7 +3,7 @@
 
 - [Introduction to Data Analysis for Aquatic Sciences](http://genefish.co)
 
-
+- [Advanced R](https://github.com/super-advanced-r-fall-2019)
 
 
 
