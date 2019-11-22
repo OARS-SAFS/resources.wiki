@@ -8,11 +8,33 @@
 
 
 
-## Online Courses
+## Online Courses & Workshops
 
-
+- [Data Science in the tidyverse](https://github.com/AmeliaMN/data-science-in-tidyverse)
 
 
 
 
 ## Tutorials
+
+- [List of R tutorials for Data Science](https://www.r-bloggers.com/curated-list-of-r-tutorials-for-data-science/)
+
+- [Happy Git and GitHub for the useR](https://happygitwithr.com/) 
+
+
+## Online books, blogs & articles
+
+- [R for Data Science](https://r4ds.had.co.nz/)
+
+- [Introduction to Open Data Science](http://ohi-science.org/data-science-training/)
+
+- [Practical Data Science for Stats](https://peerj.com/collections/50-practicaldatascistats/)
+
+- [A Quick Introduction to Version Control with Git and GitHub](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004668)
+
+- [Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)
+
+
+## Podcasts
+
+- [List of Data Science Podcasts](https://realpython.com/data-science-podcasts/)
