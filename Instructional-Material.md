@@ -21,6 +21,7 @@
 
 - [Happy Git and GitHub for the useR](https://happygitwithr.com/) 
 
+- [Become a Git Guru](https://www.atlassian.com/git/tutorials)
 
 ## Online books, blogs & articles
 
