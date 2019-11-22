@@ -18,6 +18,8 @@
 
 ## Podcasts
 
+- [DecaPod](https://podcasts.apple.com/us/podcast/decapod-bittercrab-science/id1437675248?app=podcast&mt=2)
+
 
 
 ## GitHub Organizations
