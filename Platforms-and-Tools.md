@@ -17,3 +17,5 @@
 ## More
 
 [Jupyter Notebook](https://jupyter.org)
+
+[Github Markdown Emojis](https://www.webpagefx.com/tools/emoji-cheat-sheet/)
