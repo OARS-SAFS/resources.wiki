@@ -5,6 +5,7 @@
 [Markdown Table Generator](https://www.tablesgenerator.com/markdown_tables)
 
 ## R
+[RStudio Cheatsheets](https://rstudio.com/resources/cheatsheets/)
 
 ## Bash
 
