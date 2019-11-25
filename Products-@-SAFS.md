@@ -10,6 +10,7 @@
 
 ## Lab Notebooks
 
+- [Sam White](https://robertslab.github.io/sams-notebook/)
 
 
 ## Blogs
