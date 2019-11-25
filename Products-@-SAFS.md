@@ -15,7 +15,7 @@
 
 ## Blogs
 
-
+- [UW Freshwater Initiative](https://freshwater.uw.edu/news-and-blog/)
 
 ## Podcasts
 
