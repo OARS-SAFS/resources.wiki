@@ -27,6 +27,8 @@
 
 - [R for Data Science](https://r4ds.had.co.nz/)
 
+- [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
+
 - [Introduction to Open Data Science](http://ohi-science.org/data-science-training/)
 
 - [Practical Data Science for Stats](https://peerj.com/collections/50-practicaldatascistats/)
