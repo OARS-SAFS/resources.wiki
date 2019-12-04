@@ -1,7 +1,7 @@
 
 ## Courses @ SAFS 
 
-- [Introduction to Data Analysis for Aquatic Sciences](http://genefish.co)
+- [Introduction to Data Analysis for Aquatic Sciences](http://genefish.co) - Undergraduate course based on Carpentries semester-long biology course. All content (including solutions) available.
 
 - [Advanced R](https://github.com/super-advanced-r-fall-2019)
 
