@@ -6,6 +6,8 @@
 
 ## Data Repositories
 
+[Open Science Framework](https://osf.io/dashboard/)
+
 [Figshare](https://figshare.com)
 
 [Zenodo](https://zenodo.org)
