@@ -12,6 +12,8 @@
 
 - [Data Science in the tidyverse](https://github.com/AmeliaMN/data-science-in-tidyverse)
 
+- [Software Carpentry](https://software-carpentry.org/lessons/) (Beginner lessons for the shell, git, Python, & R)
+
 
 
 
